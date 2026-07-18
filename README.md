@@ -12,10 +12,6 @@ in a **history panel** you can revisit at any time.
 "How many rows are in the sales sheet?" → "There are 12 rows."
 ```
 
-See `claud.md` for the original product spec.
-
----
-
 ## What it does
 
 1. **Upload** a `.xlsx` or `.csv` workbook. AskSheet profiles every sheet —
